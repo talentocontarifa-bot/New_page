@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nexus Creative - Diseño que Construye Imperios</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              nexus: {
+                black: '#020617',
+                dark: '#0a0f1e',
+                cyan: '#00f2ff',
+                blue: '#0066ff',
+                purple: '#bc13fe',
+                magenta: '#ff00ff'
+              }
+            },
+            fontFamily: {
+              orbitron: ['Orbitron', 'sans-serif'],
+              rajdhani: ['Rajdhani', 'sans-serif']
+            },
+            boxShadow: {
+              'neon-cyan': '0 0 15px rgba(0, 242, 255, 0.4), 0 0 5px rgba(0, 242, 255, 0.2)',
+              'neon-purple': '0 0 15px rgba(188, 19, 254, 0.4), 0 0 5px rgba(188, 19, 254, 0.2)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #020617;
+        color: white;
+        overflow-x: hidden;
+      }
+      .glow-text {
+        text-shadow: 0 0 10px rgba(0, 242, 255, 0.7);
+      }
+      .cyber-gradient {
+        background: linear-gradient(135deg, rgba(0, 242, 255, 0.1) 0%, rgba(188, 19, 254, 0.1) 100%);
+      }
+      .card-border {
+        border: 1px solid rgba(0, 242, 255, 0.3);
+        transition: all 0.3s ease;
+      }
+      .card-border:hover {
+        border-color: rgba(0, 242, 255, 1);
+        box-shadow: 0 0 20px rgba(0, 242, 255, 0.2);
+      }
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #020617;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #00f2ff;
+        border-radius: 10px;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
